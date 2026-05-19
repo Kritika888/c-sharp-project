@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "A00kFml0Hkg=",
+  "success": true,
+  "projectFilePath": "D:\\Coding\\C#project\\C#project.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sriva\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\sriva\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
